@@ -23,7 +23,7 @@
 
 ## Top Languages
 
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kds-JS&theme=great-gatsby) |
+| ![Top Langs](./profile/top-langs.svg) |
 | :----------------------------------------------------------------------------------------------------: |
 
 ## Contact
